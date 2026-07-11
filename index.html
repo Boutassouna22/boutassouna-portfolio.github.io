@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Boutassouna Youcef - Full Stack Developer & Tech Enthusiast Portfolio">
+    <title>Boutassouna Youcef | Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+    <!-- Background Canvas -->
+    <canvas id="networkCanvas"></canvas>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-b">B</span><span class="logo-y">Y</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#football">Football</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="theme-switch-wrapper">
+                <span class="theme-label">DARK MODE</span>
+                <label class="theme-switch" for="checkbox" title="Toggle Dark Mode">
+                    <input type="checkbox" id="checkbox" checked />
+                    <div class="slider round">
+                        <i class="fas fa-sun sun-icon"></i>
+                        <i class="fas fa-moon moon-icon"></i>
+                    </div>
+                </label>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-container">
+                <div class="hero-image-wrapper">
+                    <img src="assets/images/headshot.png" alt="Boutassouna Youcef" class="hero-image">
+                    <div class="image-glow"></div>
+                </div>
+                <div class="hero-content">
+                    <h1 class="hero-title">BOUTASSOUNA <span>YOUCEF</span></h1>
+                    <h2 class="hero-subtitle">Full Stack Developer <span class="divider">|</span> Graphic Designer <span class="divider">|</span> Tech Enthusiast</h2>
+                    
+                    <div class="contact-details-grid">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>boutassouna.youcef@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <span>+213 673 544 753</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-birthday-cake"></i>
+                            <span>Born: 31/03/2002</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Location: Ghardaïa, Algeria</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2 class="section-title gold-text">MY PORTFOLIO PROJECTS</h2>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="assets/images/project_ecommerce.png" alt="E-commerce Web App">
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-primary btn-sm"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Premium E-commerce Platform</h3>
+                            <p class="project-tech">React.js / Node.js / MongoDB / Tailwind</p>
+                            <p class="project-desc">A full-stack e-commerce solution featuring real-time inventory, secure payment gateways, and a sleek user interface.</p>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="assets/images/project_dashboard.png" alt="Analytics Dashboard">
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-primary btn-sm"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">SaaS Analytics Dashboard</h3>
+                            <p class="project-tech">Next.js / TypeScript / PostgreSQL / Recharts</p>
+                            <p class="project-desc">A robust data visualization dashboard for SaaS businesses, with real-time analytics and detailed reporting.</p>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="assets/images/project_mobile.png" alt="Fitness Mobile App">
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-primary btn-sm"><i class="fas fa-external-link-alt"></i> View Case Study</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">ProFit Mobile Tracker</h3>
+                            <p class="project-tech">React Native / Expo / Firebase / Redux</p>
+                            <p class="project-desc">A comprehensive fitness tracking mobile app with custom workout plans and beautiful UI visualizations.</p>
+                        </div>
+                    </article>
+
+                    <!-- Project 4 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="assets/images/project_ecommerce.png" alt="Web3 Dashboard">
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-primary btn-sm"><i class="fas fa-external-link-alt"></i> View Code</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Crypto Web3 Dashboard</h3>
+                            <p class="project-tech">React / Web3.js / Tailwind</p>
+                            <p class="project-desc">A modern decentralized application interface for tracking crypto assets and wallet balances.</p>
+                        </div>
+                    </article>
+
+                    <!-- Project 5 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="assets/images/project_dashboard.png" alt="Graphic Design Portfolio">
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-primary btn-sm"><i class="fas fa-external-link-alt"></i> View Gallery</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Brand Identity System</h3>
+                            <p class="project-tech">Adobe Illustrator / Figma</p>
+                            <p class="project-desc">Complete branding package including logo design, typography, and marketing assets.</p>
+                        </div>
+                    </article>
+
+                    <!-- Project 6 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="assets/images/project_mobile.png" alt="Social Media App">
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-primary btn-sm"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Social Connect App</h3>
+                            <p class="project-tech">Flutter / Firebase</p>
+                            <p class="project-desc">A sleek social media platform for connecting tech enthusiasts and developers.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills">
+            <div class="container">
+                <h2 class="section-title gold-text">MY SKILLS</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <i class="fab fa-html5 skill-icon"></i>
+                        <h3>Frontend Development</h3>
+                        <p>HTML5, CSS3, JavaScript, React.js, Tailwind CSS</p>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fab fa-node-js skill-icon"></i>
+                        <h3>Backend Development</h3>
+                        <p>Node.js, Express, Next.js, RESTful APIs</p>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-database skill-icon"></i>
+                        <h3>Databases</h3>
+                        <p>MongoDB, PostgreSQL, MySQL, Firebase</p>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-paint-brush skill-icon"></i>
+                        <h3>Graphic Design</h3>
+                        <p>Adobe Photoshop, Illustrator, Figma, UI/UX Design</p>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 95%;"></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Football & Achievements Section -->
+        <section id="football" class="football">
+            <div class="container">
+                <h2 class="section-title gold-text">FOOTBALL & ACHIEVEMENTS</h2>
+                <div class="football-grid">
+                    <!-- Achievement 1 -->
+                    <div class="football-card">
+                        <div class="football-image">
+                            <img src="assets/images/action1.png" alt="Boutassouna in action">
+                        </div>
+                        <div class="football-content">
+                            <h3>Passion on the Pitch</h3>
+                            <p>Wearing the #7 jersey, I bring the same dedication, teamwork, and agility to the football field as I do to my development projects. Playing in local competitive leagues keeps me sharp and driven.</p>
+                        </div>
+                    </div>
+
+                    <!-- Achievement 2 -->
+                    <div class="football-card">
+                        <div class="football-image">
+                            <img src="assets/images/action2.png" alt="Boutassouna holding a trophy">
+                        </div>
+                        <div class="football-content">
+                            <h3>Tournament Champion</h3>
+                            <p>Proudly representing the Algerian colors. Success requires persistence, strategy, and collaboration—values that resonate across both sports and technology.</p>
+                        </div>
+                    </div>
+
+                    <!-- Achievement 3 -->
+                    <div class="football-card">
+                        <div class="football-image">
+                            <img src="assets/images/action3.png" alt="Team Spirit">
+                        </div>
+                        <div class="football-content">
+                            <h3>Team Leadership</h3>
+                            <p>Guiding the team through tough matches, fostering communication and strong team spirit on and off the field.</p>
+                        </div>
+                    </div>
+
+                    <!-- Achievement 4 -->
+                    <div class="football-card">
+                        <div class="football-image">
+                            <img src="assets/images/action4.png" alt="Local League">
+                        </div>
+                        <div class="football-content">
+                            <h3>Local League MVP</h3>
+                            <p>Awarded Most Valuable Player in the Ghardaïa regional tournament for outstanding performance and sportsmanship.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <span class="logo-b">B</span><span class="logo-y">Y</span>
+                </div>
+                <p>&copy; 2026 Boutassouna Youcef. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.facebook.com/boutassouna.youcef" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <div class="footer-contact-details">
+                    <a href="mailto:boutassouna.youcef@gmail.com"><i class="fas fa-envelope"></i> boutassouna.youcef@gmail.com</a>
+                    <a href="tel:+213673544753"><i class="fas fa-phone-alt"></i> +213 673 544753</a>
+                    <span><i class="fas fa-map-marker-alt"></i> Ghardaïa, Algeria</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
