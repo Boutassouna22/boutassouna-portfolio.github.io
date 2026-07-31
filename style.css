@@ -503,18 +503,18 @@ input:checked + .slider:before {
     font-size: 0.95rem;
 }
 
-/* ===== FOOTBALL SECTION ===== */
-.football {
+/* ===== ACHIEVEMENTS SECTION ===== */
+.ACHIEVEMENTS {
     padding: 8rem 0;
 }
 
-.football-grid {
+.ACHIEVEMENTS-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 4rem;
 }
 
-.football-card {
+.ACHIEVEMENTS-card {
     display: flex;
     flex-direction: column;
     border-radius: 16px;
@@ -524,34 +524,34 @@ input:checked + .slider:before {
     transition: transform var(--transition-medium);
 }
 
-.football-card:hover {
+.ACHIEVEMENTS-card:hover {
     transform: translateY(-5px);
     border-color: var(--accent-secondary);
 }
 
-.football-image {
+.ACHIEVEMENTS-image {
     width: 100%;
     height: 350px;
 }
 
-.football-image img {
+.ACHIEVEMENTS-image img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: center top;
 }
 
-.football-content {
+.ACHIEVEMENTS-content {
     padding: 2.5rem;
 }
 
-.football-content h3 {
+.ACHIEVEMENTS-content h3 {
     font-size: 1.75rem;
     margin-bottom: 1rem;
     color: var(--text-primary);
 }
 
-.football-content p {
+.ACHIEVEMENTS-content p {
     color: var(--text-secondary);
     font-size: 1.05rem;
 }
@@ -659,7 +659,7 @@ input:checked + .slider:before {
         justify-content: center;
     }
     
-    .football-grid {
+    .ACHIEVEMENTS-grid {
         grid-template-columns: 1fr;
     }
 }
